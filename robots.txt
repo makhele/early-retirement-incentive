@@ -5,7 +5,7 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://YOUR-USERNAME.github.io/early-retirement-incentive/sitemap.xml
+Sitemap: https://makhele.github.io/early-retirement-incentive/sitemap.xml
 
 # Crawl delay (polite to search engines)
 Crawl-delay: 10

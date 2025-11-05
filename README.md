@@ -31,30 +31,27 @@ A comprehensive website for the South African Public Service Early Retirement Pr
 ## How to Deploy on GitHub Pages
 
 1. **Create a new repository on GitHub**
-   - Go to [GitHub](https://github.com) and sign in
+   - Go to [GitHub](https://github.com/makhele) and sign in
    - Click "New" repository
-   - Name it (e.g., `early-retirement-incentive`)
+   - Name it `early-retirement-incentive`
    - Make it public
    - Don't initialize with README (we already have files)
 
 2. **Push your files to GitHub**
    ```bash
    cd C:\repos\early-retirement-incentive
-   git init
-   git add .
-   git commit -m "Initial commit: Early retirement incentive website"
+   git remote add origin https://github.com/makhele/early-retirement-incentive.git
    git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/early-retirement-incentive.git
    git push -u origin main
    ```
 
 3. **Enable GitHub Pages**
-   - Go to your repository on GitHub
+   - Go to [your repository](https://github.com/makhele/early-retirement-incentive)
    - Click "Settings"
    - Scroll to "Pages" in the left sidebar
    - Under "Source", select "main" branch
    - Click "Save"
-   - Your site will be published at: `https://YOUR-USERNAME.github.io/early-retirement-incentive/`
+   - Your site will be published at: **https://makhele.github.io/early-retirement-incentive/**
 
 ## File Structure
 
