@@ -145,7 +145,7 @@
                     <span id="total-incentive" class="result-value"></span>
                 </div>
                 <div class="result-item tax-item">
-                    <span class="result-label">Less: Tax (SARS 2025/26):</span>
+                    <span class="result-label">Less: Withdrawal Benefit Tax:</span>
                     <span id="tax-amount" class="result-value tax-deduction"></span>
                 </div>
                 <div class="result-item total net-total">
@@ -153,7 +153,7 @@
                     <span id="net-incentive" class="result-value"></span>
                 </div>
                 <div class="disclaimer">
-                    <small><strong>Note:</strong> This is an estimate based on SARS 2025/26 tax tables. Actual tax may vary depending on your total annual income, deductions, and other factors. This calculation assumes the incentive is your only income for tax purposes. Consult your HR department and tax advisor for precise calculations.</small>
+                    <small><strong>Note:</strong> This is an estimate using the SARS Withdrawal Benefit Tax Table (2026 tax year: 1 March 2025 – 28 February 2026). The calculation assumes this is your first/only withdrawal benefit. If you've previously withdrawn from retirement funds, your actual tax will be higher due to the cumulative nature of withdrawal benefit taxation. Consult your HR department and tax advisor for precise calculations.</small>
                 </div>
             </div>
         </section>
@@ -187,10 +187,14 @@
         <!-- Tax Information Section -->
         <section class="card">
             <h2>💵 Tax Information</h2>
-            <p>The financial incentive is subject to income tax according to SARS regulations. The calculator uses the 2025/26 tax year tables.</p>
+            <p>The financial incentive is taxed as a <strong>Retirement Fund Lump Sum Withdrawal Benefit</strong> according to SARS regulations. The calculator uses the 2026 tax year (1 March 2025 – 28 February 2026) withdrawal benefit tax table.</p>
+
+            <div class="alert" style="background: #d1fae5; border-left-color: #10b981; margin-top: 15px;">
+                <strong>✅ Good News!</strong> The first <strong>R27,500</strong> of your withdrawal benefit is <strong>tax-free</strong>!
+            </div>
 
             <div class="tax-table-container">
-                <h3>SARS 2025/26 Tax Brackets</h3>
+                <h3>SARS Withdrawal Benefit Tax Table (2026 Tax Year)</h3>
                 <table class="tax-table">
                     <thead>
                         <tr>
@@ -199,33 +203,21 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td>1 – 237,100</td>
-                            <td>18% of taxable income</td>
+                        <tr class="tax-free-row">
+                            <td>1 – 27,500</td>
+                            <td><strong>0% (Tax-Free)</strong></td>
                         </tr>
                         <tr>
-                            <td>237,101 – 370,500</td>
-                            <td>R42,678 + 26% above R237,100</td>
+                            <td>27,501 – 726,000</td>
+                            <td>18% of taxable income above R27,500</td>
                         </tr>
                         <tr>
-                            <td>370,501 – 512,800</td>
-                            <td>R77,362 + 31% above R370,500</td>
+                            <td>726,001 – 1,089,000</td>
+                            <td>R125,730 + 27% above R726,000</td>
                         </tr>
                         <tr>
-                            <td>512,801 – 673,000</td>
-                            <td>R121,475 + 36% above R512,800</td>
-                        </tr>
-                        <tr>
-                            <td>673,001 – 857,900</td>
-                            <td>R179,147 + 39% above R673,000</td>
-                        </tr>
-                        <tr>
-                            <td>857,901 – 1,817,000</td>
-                            <td>R251,258 + 41% above R857,900</td>
-                        </tr>
-                        <tr>
-                            <td>1,817,001 and above</td>
-                            <td>R644,489 + 45% above R1,817,000</td>
+                            <td>1,089,001 and above</td>
+                            <td>R223,740 + 36% above R1,089,000</td>
                         </tr>
                     </tbody>
                 </table>
@@ -234,11 +226,19 @@
             <div class="alert" style="margin-top: 20px;">
                 <strong>⚠️ Important Tax Notes:</strong>
                 <ul style="margin-top: 10px; margin-left: 20px;">
-                    <li>The calculator assumes the incentive is treated as a lump sum payment</li>
-                    <li>Your actual tax may differ based on your total annual income</li>
+                    <li>This is a <strong>Retirement Fund Lump Sum Withdrawal Benefit</strong> tax calculation</li>
+                    <li>Tax is cumulative - it considers all previous withdrawal benefits since March 2009</li>
+                    <li>The calculator assumes this is your first/only withdrawal benefit</li>
+                    <li>If you've received previous withdrawal benefits, your actual tax will be higher</li>
                     <li>Tax rebates and other deductions are not included in this estimate</li>
-                    <li>Consult with a tax advisor for your specific situation</li>
+                    <li>Your actual tax may differ - consult with SARS or a tax advisor for your specific situation</li>
                 </ul>
+            </div>
+
+            <div class="info-box" style="margin-top: 20px;">
+                <h3>📚 What is a Withdrawal Benefit?</h3>
+                <p>Retirement fund lump sum withdrawal benefits consist of lump sums from a pension, pension preservation, provident, provident preservation or retirement annuity fund on withdrawal. The early retirement incentive payment falls under this category.</p>
+                <p style="margin-top: 10px;"><strong>Source:</strong> SARS Budget Tax Guide (updated 21 May 2025)</p>
             </div>
         </section>
 

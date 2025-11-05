@@ -6,7 +6,7 @@ A comprehensive website for the South African Public Service Early Retirement Pr
 
 - 📋 Complete programme overview and summary
 - 🧮 Interactive calculator for retirement incentives with tax calculation
-- 💵 SARS 2025/26 tax table integration for accurate net payment estimates
+- 💵 SARS Withdrawal Benefit Tax Table (2026 tax year) for accurate net payment estimates
 - ✅ Eligibility criteria and requirements
 - 📞 Contact information and resources
 - 💰 Breakdown of benefits and coverage
@@ -78,10 +78,10 @@ early-retirement-incentive/
 5. Click "Calculate Incentive"
 6. View your estimated financial incentive including:
    - Gross incentive (before tax)
-   - Tax deduction (based on SARS 2025/26 tables)
+   - Withdrawal benefit tax deduction (first R27,500 tax-free!)
    - Net incentive (after tax)
 
-**Note:** The calculator provides estimates based on SARS 2025/26 tax tables. Actual amounts may vary depending on your total annual income, deductions, and other factors. Consult your HR department and tax advisor for precise calculations.
+**Note:** The calculator uses the SARS Withdrawal Benefit Tax Table (2026 tax year: 1 March 2025 – 28 February 2026). The calculation assumes this is your first/only withdrawal benefit. If you've previously withdrawn from retirement funds, your actual tax will be higher due to cumulative taxation. Consult your HR department and tax advisor for precise calculations.
 
 ## Important Disclaimers
 

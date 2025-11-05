@@ -157,24 +157,23 @@ function formatCurrency(amount) {
     return 'R ' + amount.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 }
 
-// Tax calculation based on SARS 2025/26 tax table
+// Tax calculation based on SARS Withdrawal Benefit Tax Table
+// 2026 tax year (1 March 2025 – 28 February 2026)
 function calculateTax(taxableIncome) {
     let tax = 0;
 
-    if (taxableIncome <= 237100) {
-        tax = taxableIncome * 0.18;
-    } else if (taxableIncome <= 370500) {
-        tax = 42678 + (taxableIncome - 237100) * 0.26;
-    } else if (taxableIncome <= 512800) {
-        tax = 77362 + (taxableIncome - 370500) * 0.31;
-    } else if (taxableIncome <= 673000) {
-        tax = 121475 + (taxableIncome - 512800) * 0.36;
-    } else if (taxableIncome <= 857900) {
-        tax = 179147 + (taxableIncome - 673000) * 0.39;
-    } else if (taxableIncome <= 1817000) {
-        tax = 251258 + (taxableIncome - 857900) * 0.41;
+    if (taxableIncome <= 27500) {
+        // First R27,500 is tax-free
+        tax = 0;
+    } else if (taxableIncome <= 726000) {
+        // 18% of taxable income above R27,500
+        tax = (taxableIncome - 27500) * 0.18;
+    } else if (taxableIncome <= 1089000) {
+        // R125,730 + 27% of taxable income above R726,000
+        tax = 125730 + (taxableIncome - 726000) * 0.27;
     } else {
-        tax = 644489 + (taxableIncome - 1817000) * 0.45;
+        // R223,740 + 36% of taxable income above R1,089,000
+        tax = 223740 + (taxableIncome - 1089000) * 0.36;
     }
 
     return tax;

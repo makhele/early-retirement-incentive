@@ -349,6 +349,19 @@ main {
     color: #1e3a8a;
 }
 
+.tax-table .tax-free-row {
+    background: #d1fae5 !important;
+    font-weight: 600;
+}
+
+.tax-table .tax-free-row:hover {
+    background: #a7f3d0 !important;
+}
+
+.tax-table .tax-free-row td {
+    color: #065f46;
+}
+
 /* Important List */
 .important-list {
     margin-left: 20px;
