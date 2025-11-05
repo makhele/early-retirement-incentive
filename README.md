@@ -2,6 +2,9 @@
 
 A comprehensive website for the South African Public Service Early Retirement Programme (ERP) and Voluntary Exit Programme (VEP) 2025-2027.
 
+**Created by:** Sabata Makhele
+**Purpose:** Help public service employees make informed retirement decisions with accurate tax calculations
+
 ## Features
 
 - 📋 Complete programme overview and summary
@@ -112,6 +115,19 @@ early-retirement-incentive/
 - [GEPF Website](https://www.gepf.gov.za) - Government Employees Pension Fund
 - [DPSA Website](https://www.dpsa.gov.za) - Department of Public Service and Administration
 
+## SEO Features
+
+The website includes comprehensive SEO optimization:
+- ✅ Meta tags for search engines
+- ✅ Open Graph tags for social media sharing (Facebook, LinkedIn)
+- ✅ Twitter Card tags
+- ✅ Structured Data (JSON-LD) for rich search results
+- ✅ Sitemap.xml for search engine indexing
+- ✅ Robots.txt for crawler guidance
+- ✅ Semantic HTML5 markup
+- ✅ Mobile-responsive design
+- ✅ Fast loading performance
+
 ## Browser Compatibility
 
 The website is compatible with:
@@ -121,10 +137,20 @@ The website is compatible with:
 - Edge (latest)
 - Mobile browsers
 
+## Author
+
+**Sabata Makhele**
+
+Dedicated to helping South African public service employees make informed retirement decisions through accessible, accurate information and tools.
+
 ## License
 
 This project is created for informational purposes based on publicly available government circulars.
 
+**Disclaimer:** This calculator provides estimates only. Not affiliated with DPSA, SARS, or GEPF. Always consult with your HR department and tax advisor for official calculations.
+
 ## Acknowledgments
 
-Based on DPSA Circular Nr 38 of 2025 - Department of Public Service and Administration, Republic of South Africa.
+- Based on DPSA Circular Nr 38 of 2025 - Department of Public Service and Administration
+- Tax calculations based on SARS Budget Tax Guide (updated 21 May 2025)
+- Created to serve the South African Public Service community

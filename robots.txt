@@ -1,0 +1,11 @@
+# robots.txt for SA Public Service Early Retirement Calculator
+# Created by Sabata Makhele
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://YOUR-USERNAME.github.io/early-retirement-incentive/sitemap.xml
+
+# Crawl delay (polite to search engines)
+Crawl-delay: 10

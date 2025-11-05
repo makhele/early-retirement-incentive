@@ -422,13 +422,50 @@ a.pdf-link:hover {
 footer {
     background: #1e293b;
     color: white;
-    text-align: center;
-    padding: 30px 0;
+    padding: 40px 0 20px;
     margin-top: 40px;
 }
 
-footer p {
-    margin-bottom: 10px;
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-section h4 {
+    color: #93c5fd;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.footer-section p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+.footer-section a {
+    color: #93c5fd;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #60a5fa;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #475569;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin: 0;
 }
 
 /* Responsive Design */
@@ -471,6 +508,15 @@ footer p {
 
     .result-label {
         margin-bottom: 5px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-section {
+        text-align: center;
     }
 }
 
