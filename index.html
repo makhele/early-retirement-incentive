@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SA Public Service Early Retirement Programme 2025</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏛️ Early Retirement Incentive Programme</h1>
+            <p class="subtitle">South African Public Service | 2025-2027</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Summary Section -->
+        <section class="card">
+            <h2>📋 Programme Overview</h2>
+            <p>The Department of Public Service and Administration has introduced an incentivised Early Retirement Programme (ERP) and Voluntary Exit Programme (VEP) for eligible public service employees.</p>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>🗓️ Application Period</h3>
+                    <p><strong>Opens:</strong> 15 October 2025<br>
+                    <strong>Closes:</strong> 30 November 2025</p>
+                </div>
+                <div class="info-box">
+                    <h3>⏰ Implementation Period</h3>
+                    <p>1 October 2025 to<br>31 March 2027</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eligibility Section -->
+        <section class="card">
+            <h2>✅ Who Qualifies?</h2>
+
+            <div class="programme-type">
+                <h3>Early Retirement Programme (ERP) - Ages 55-59</h3>
+                <ul>
+                    <li>Employees aged 55 to 59 years</li>
+                    <li>Minimum 10 years of pensionable service required</li>
+                    <li>Retirement <strong>without pension penalties</strong></li>
+                    <li>Additional financial incentive provided</li>
+                </ul>
+                <div class="incentive-box">
+                    <strong>Financial Incentive:</strong>
+                    <ul>
+                        <li>2 weeks' basic salary per year for the first 20 years of service</li>
+                        <li>+ 1 week's basic salary for each additional year of service</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="programme-type">
+                <h3>Voluntary Exit Programme (VEP) - Ages 60-63</h3>
+                <ul>
+                    <li>Employees aged 60 to 63 years</li>
+                    <li>Minimum 10 years of pensionable service required</li>
+                    <li>Normal retirement (no pension penalty)</li>
+                    <li>Financial incentive provided</li>
+                </ul>
+                <div class="incentive-box">
+                    <strong>Financial Incentive:</strong>
+                    <ul>
+                        <li>2 weeks' basic salary per year for the first 10 years of service</li>
+                        <li>+ 1 week's basic salary for each additional year of service</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="alert">
+                <strong>⚠️ Not Eligible:</strong> Contract employees, temporary employees, and those with less than 10 years of pensionable service
+            </div>
+        </section>
+
+        <!-- Calculator Section -->
+        <section class="card calculator-section">
+            <h2>🧮 Retirement Incentive Calculator</h2>
+            <p>Calculate your estimated financial incentive based on your age, salary, and years of service.</p>
+
+            <form id="calculator-form">
+                <div class="form-group">
+                    <label for="age">Your Age:</label>
+                    <input type="number" id="age" min="55" max="63" required>
+                    <small>Must be between 55-63 years</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="salary">Annual Basic/Pensionable Salary (R):</label>
+                    <input type="number" id="salary" min="0" step="0.01" required>
+                    <small>For SMS (Levels 11-16): Enter pensionable portion (usually 60-75% of total package)</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="years-of-service">Years of Pensionable Service:</label>
+                    <input type="number" id="years-of-service" min="10" max="50" required>
+                    <small>Minimum 10 years required</small>
+                </div>
+
+                <button type="submit" class="btn-calculate">Calculate Incentive</button>
+            </form>
+
+            <div id="results" class="results hidden">
+                <h3>📊 Your Estimated Financial Incentive</h3>
+                <div class="result-item">
+                    <span class="result-label">Programme Type:</span>
+                    <span id="programme-type" class="result-value"></span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">First Period Incentive:</span>
+                    <span id="first-period" class="result-value"></span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">Additional Years Incentive:</span>
+                    <span id="additional-years" class="result-value"></span>
+                </div>
+                <div class="result-item total">
+                    <span class="result-label">Total Incentive (before tax):</span>
+                    <span id="total-incentive" class="result-value"></span>
+                </div>
+                <div class="disclaimer">
+                    <small><strong>Note:</strong> This is an estimate. The actual amount may vary. Tax will apply according to SARS regulations. Consult your HR department for precise calculations.</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Benefits Section -->
+        <section class="card">
+            <h2>💰 What's Covered?</h2>
+
+            <div class="benefits-grid">
+                <div class="benefit-box funded-centrally">
+                    <h3>Funded by National Treasury</h3>
+                    <ul>
+                        <li>Pension penalty waiver (ERP only)</li>
+                        <li>Financial incentive payments</li>
+                        <li>Post-retirement medical assistance</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-box funded-department">
+                    <h3>Funded by Your Department</h3>
+                    <ul>
+                        <li>Pro-rata service bonus</li>
+                        <li>Unused annual leave</li>
+                        <li>Capped leave balance</li>
+                        <li>Resettlement costs (if applicable)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Important Notes Section -->
+        <section class="card">
+            <h2>⚡ Important Information</h2>
+            <ul class="important-list">
+                <li><strong>No Re-employment:</strong> Accepting this incentive prevents future re-employment in the public service</li>
+                <li><strong>3-Month Notice:</strong> Required after approval by Executive Authority and National Treasury</li>
+                <li><strong>Not Automatic:</strong> Applications are subject to approval based on departmental criteria and service delivery needs</li>
+                <li><strong>Tax Applicable:</strong> All payments are subject to SARS tax regulations</li>
+                <li><strong>Application Process:</strong> Submit to your HR department for consideration</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="card">
+            <h2>📞 Need Help?</h2>
+            <p>Contact the DPSA officials responsible for ERP:</p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <strong>Ms Nomsa Rilityane</strong><br>
+                    📧 NomsaR@dpsa.gov.za<br>
+                    ☎️ (012) 336 1285
+                </div>
+                <div class="contact-item">
+                    <strong>Ms Motaung Salome</strong><br>
+                    📧 Salomem@dpsa.gov.za<br>
+                    ☎️ (012) 336 1072
+                </div>
+                <div class="contact-item">
+                    <strong>Ms Mkhwanazi Gladys</strong><br>
+                    📧 gladysn@dpsa.gov.za<br>
+                    ☎️ (012) 336 1072
+                </div>
+            </div>
+
+            <div class="alert" style="margin-top: 20px;">
+                <strong>🌐 Additional Resources:</strong><br>
+                GEPF Website: <a href="https://www.gepf.gov.za" target="_blank">www.gepf.gov.za</a><br>
+                DPSA Website: <a href="https://www.dpsa.gov.za" target="_blank">www.dpsa.gov.za</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Based on DPSA Circular Nr 38 of 2025 | Department of Public Service and Administration</p>
+            <p><small>This is an informational website. For official applications, consult your department's HR office.</small></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
