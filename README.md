@@ -5,10 +5,12 @@ A comprehensive website for the South African Public Service Early Retirement Pr
 ## Features
 
 - 📋 Complete programme overview and summary
-- 🧮 Interactive calculator for retirement incentives
+- 🧮 Interactive calculator for retirement incentives with tax calculation
+- 💵 SARS 2025/26 tax table integration for accurate net payment estimates
 - ✅ Eligibility criteria and requirements
 - 📞 Contact information and resources
 - 💰 Breakdown of benefits and coverage
+- 📄 Direct PDF download link to official circular
 - 📱 Fully responsive design (mobile-friendly)
 
 ## Programme Details
@@ -66,13 +68,20 @@ early-retirement-incentive/
 ## Calculator Usage
 
 1. Enter your age (55-63 years)
-2. Enter your annual basic/pensionable salary
-   - For SMS members (Levels 11-16): Enter the pensionable portion (usually 60-75% of total package)
-3. Enter your years of pensionable service (minimum 10 years)
-4. Click "Calculate Incentive"
-5. View your estimated financial incentive
+2. Enter your annual salary
+   - For Levels 1-10: Enter your basic salary
+   - For SMS (Levels 11-16): Enter your total package
+3. Enter your pensionable percentage
+   - Default: 100% for Levels 1-10
+   - For SMS: Usually 60%, 70%, or 75% depending on your package
+4. Enter your years of pensionable service (minimum 10 years)
+5. Click "Calculate Incentive"
+6. View your estimated financial incentive including:
+   - Gross incentive (before tax)
+   - Tax deduction (based on SARS 2025/26 tables)
+   - Net incentive (after tax)
 
-**Note:** The calculator provides estimates. Actual amounts may vary. Consult your HR department for precise calculations.
+**Note:** The calculator provides estimates based on SARS 2025/26 tax tables. Actual amounts may vary depending on your total annual income, deductions, and other factors. Consult your HR department and tax advisor for precise calculations.
 
 ## Important Disclaimers
 

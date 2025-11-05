@@ -87,6 +87,11 @@ function calculateIncentive(age, pensionableSalary, yearsOfService, totalSalary,
 
     const totalIncentive = firstPeriodIncentive + additionalIncentive;
 
+    // Calculate tax on the incentive
+    const taxAmount = calculateTax(totalIncentive);
+    const netIncentive = totalIncentive - taxAmount;
+    const effectiveTaxRate = (taxAmount / totalIncentive) * 100;
+
     return {
         programmeType,
         firstPeriodIncentive,
@@ -96,7 +101,10 @@ function calculateIncentive(age, pensionableSalary, yearsOfService, totalSalary,
         additionalYears,
         pensionableSalary,
         totalSalary,
-        pensionablePercentage
+        pensionablePercentage,
+        taxAmount,
+        netIncentive,
+        effectiveTaxRate
     };
 }
 
@@ -133,8 +141,13 @@ function displayResults(result) {
         : 'Not applicable';
     document.getElementById('additional-years').textContent = additionalText;
 
-    // Update total
+    // Update total (before tax)
     document.getElementById('total-incentive').textContent = formatCurrency(result.totalIncentive);
+
+    // Update tax information
+    document.getElementById('tax-amount').textContent =
+        `${formatCurrency(result.taxAmount)} (${result.effectiveTaxRate.toFixed(1)}%)`;
+    document.getElementById('net-incentive').textContent = formatCurrency(result.netIncentive);
 
     // Scroll to results
     resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -142,6 +155,29 @@ function displayResults(result) {
 
 function formatCurrency(amount) {
     return 'R ' + amount.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+}
+
+// Tax calculation based on SARS 2025/26 tax table
+function calculateTax(taxableIncome) {
+    let tax = 0;
+
+    if (taxableIncome <= 237100) {
+        tax = taxableIncome * 0.18;
+    } else if (taxableIncome <= 370500) {
+        tax = 42678 + (taxableIncome - 237100) * 0.26;
+    } else if (taxableIncome <= 512800) {
+        tax = 77362 + (taxableIncome - 370500) * 0.31;
+    } else if (taxableIncome <= 673000) {
+        tax = 121475 + (taxableIncome - 512800) * 0.36;
+    } else if (taxableIncome <= 857900) {
+        tax = 179147 + (taxableIncome - 673000) * 0.39;
+    } else if (taxableIncome <= 1817000) {
+        tax = 251258 + (taxableIncome - 857900) * 0.41;
+    } else {
+        tax = 644489 + (taxableIncome - 1817000) * 0.45;
+    }
+
+    return tax;
 }
 
 // Add input validation and formatting

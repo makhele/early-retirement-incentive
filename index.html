@@ -140,12 +140,20 @@
                     <span class="result-label">Additional Years Incentive:</span>
                     <span id="additional-years" class="result-value"></span>
                 </div>
-                <div class="result-item total">
-                    <span class="result-label">Total Incentive (before tax):</span>
+                <div class="result-item subtotal">
+                    <span class="result-label">Gross Incentive (before tax):</span>
                     <span id="total-incentive" class="result-value"></span>
                 </div>
+                <div class="result-item tax-item">
+                    <span class="result-label">Less: Tax (SARS 2025/26):</span>
+                    <span id="tax-amount" class="result-value tax-deduction"></span>
+                </div>
+                <div class="result-item total net-total">
+                    <span class="result-label">Net Incentive (after tax):</span>
+                    <span id="net-incentive" class="result-value"></span>
+                </div>
                 <div class="disclaimer">
-                    <small><strong>Note:</strong> This is an estimate. The actual amount may vary. Tax will apply according to SARS regulations. Consult your HR department for precise calculations.</small>
+                    <small><strong>Note:</strong> This is an estimate based on SARS 2025/26 tax tables. Actual tax may vary depending on your total annual income, deductions, and other factors. This calculation assumes the incentive is your only income for tax purposes. Consult your HR department and tax advisor for precise calculations.</small>
                 </div>
             </div>
         </section>
@@ -176,6 +184,64 @@
             </div>
         </section>
 
+        <!-- Tax Information Section -->
+        <section class="card">
+            <h2>💵 Tax Information</h2>
+            <p>The financial incentive is subject to income tax according to SARS regulations. The calculator uses the 2025/26 tax year tables.</p>
+
+            <div class="tax-table-container">
+                <h3>SARS 2025/26 Tax Brackets</h3>
+                <table class="tax-table">
+                    <thead>
+                        <tr>
+                            <th>Taxable Income (R)</th>
+                            <th>Tax Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1 – 237,100</td>
+                            <td>18% of taxable income</td>
+                        </tr>
+                        <tr>
+                            <td>237,101 – 370,500</td>
+                            <td>R42,678 + 26% above R237,100</td>
+                        </tr>
+                        <tr>
+                            <td>370,501 – 512,800</td>
+                            <td>R77,362 + 31% above R370,500</td>
+                        </tr>
+                        <tr>
+                            <td>512,801 – 673,000</td>
+                            <td>R121,475 + 36% above R512,800</td>
+                        </tr>
+                        <tr>
+                            <td>673,001 – 857,900</td>
+                            <td>R179,147 + 39% above R673,000</td>
+                        </tr>
+                        <tr>
+                            <td>857,901 – 1,817,000</td>
+                            <td>R251,258 + 41% above R857,900</td>
+                        </tr>
+                        <tr>
+                            <td>1,817,001 and above</td>
+                            <td>R644,489 + 45% above R1,817,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="alert" style="margin-top: 20px;">
+                <strong>⚠️ Important Tax Notes:</strong>
+                <ul style="margin-top: 10px; margin-left: 20px;">
+                    <li>The calculator assumes the incentive is treated as a lump sum payment</li>
+                    <li>Your actual tax may differ based on your total annual income</li>
+                    <li>Tax rebates and other deductions are not included in this estimate</li>
+                    <li>Consult with a tax advisor for your specific situation</li>
+                </ul>
+            </div>
+        </section>
+
         <!-- Important Notes Section -->
         <section class="card">
             <h2>⚡ Important Information</h2>
@@ -183,7 +249,7 @@
                 <li><strong>No Re-employment:</strong> Accepting this incentive prevents future re-employment in the public service</li>
                 <li><strong>3-Month Notice:</strong> Required after approval by Executive Authority and National Treasury</li>
                 <li><strong>Not Automatic:</strong> Applications are subject to approval based on departmental criteria and service delivery needs</li>
-                <li><strong>Tax Applicable:</strong> All payments are subject to SARS tax regulations</li>
+                <li><strong>Tax Applicable:</strong> All payments are subject to SARS tax regulations (see tax section above)</li>
                 <li><strong>Application Process:</strong> Submit to your HR department for consideration</li>
             </ul>
         </section>
