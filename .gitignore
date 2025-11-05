@@ -13,8 +13,12 @@ Thumbs.db
 *.swp
 *.swo
 *~
+.claude/
 
 # Temporary files
 *.tmp
 *.bak
 *.log
+
+# Large PDF reference file (not needed for website)
+*.pdf
