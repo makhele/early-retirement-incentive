@@ -318,6 +318,21 @@ a:hover {
     text-decoration: underline;
 }
 
+a.pdf-link {
+    font-weight: 600;
+    color: #dc2626;
+    padding: 2px 8px;
+    background: #fee2e2;
+    border-radius: 4px;
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+a.pdf-link:hover {
+    background: #fecaca;
+    text-decoration: none;
+}
+
 /* Footer */
 footer {
     background: #1e293b;

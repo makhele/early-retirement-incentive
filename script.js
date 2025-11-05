@@ -5,21 +5,25 @@ document.getElementById('calculator-form').addEventListener('submit', function(e
     // Get input values
     const age = parseInt(document.getElementById('age').value);
     const salary = parseFloat(document.getElementById('salary').value);
+    const pensionablePercentage = parseFloat(document.getElementById('pensionable-percentage').value);
     const yearsOfService = parseInt(document.getElementById('years-of-service').value);
 
     // Validate inputs
-    if (!validateInputs(age, salary, yearsOfService)) {
+    if (!validateInputs(age, salary, yearsOfService, pensionablePercentage)) {
         return;
     }
 
+    // Calculate pensionable salary
+    const pensionableSalary = salary * (pensionablePercentage / 100);
+
     // Calculate incentive
-    const result = calculateIncentive(age, salary, yearsOfService);
+    const result = calculateIncentive(age, pensionableSalary, yearsOfService, salary, pensionablePercentage);
 
     // Display results
     displayResults(result);
 });
 
-function validateInputs(age, salary, yearsOfService) {
+function validateInputs(age, salary, yearsOfService, pensionablePercentage) {
     if (age < 55 || age > 63) {
         alert('Age must be between 55 and 63 years.');
         return false;
@@ -35,10 +39,15 @@ function validateInputs(age, salary, yearsOfService) {
         return false;
     }
 
+    if (pensionablePercentage < 1 || pensionablePercentage > 100) {
+        alert('Pensionable percentage must be between 1% and 100%.');
+        return false;
+    }
+
     return true;
 }
 
-function calculateIncentive(age, salary, yearsOfService) {
+function calculateIncentive(age, pensionableSalary, yearsOfService, totalSalary, pensionablePercentage) {
     let programmeType;
     let firstPeriodYears;
     let firstPeriodWeeks;
@@ -53,12 +62,12 @@ function calculateIncentive(age, salary, yearsOfService) {
         firstPeriodYears = Math.min(yearsOfService, 20); // First 20 years
 
         // Calculate first period (2 weeks per year for first 20 years)
-        firstPeriodIncentive = (salary * firstPeriodYears) / 26; // 26 = 52 weeks / 2
+        firstPeriodIncentive = (pensionableSalary * firstPeriodYears) / 26; // 26 = 52 weeks / 2
 
         // Calculate additional years if any (1 week per year after 20 years)
         if (yearsOfService > 20) {
             additionalYears = yearsOfService - 20;
-            additionalIncentive = (salary * additionalYears) / 52; // 52 weeks in a year
+            additionalIncentive = (pensionableSalary * additionalYears) / 52; // 52 weeks in a year
         }
     } else if (age >= 60 && age <= 63) {
         // Voluntary Exit Programme (VEP)
@@ -67,12 +76,12 @@ function calculateIncentive(age, salary, yearsOfService) {
         firstPeriodYears = Math.min(yearsOfService, 10); // First 10 years
 
         // Calculate first period (2 weeks per year for first 10 years)
-        firstPeriodIncentive = (salary * firstPeriodYears) / 26; // 26 = 52 weeks / 2
+        firstPeriodIncentive = (pensionableSalary * firstPeriodYears) / 26; // 26 = 52 weeks / 2
 
         // Calculate additional years if any (1 week per year after 10 years)
         if (yearsOfService > 10) {
             additionalYears = yearsOfService - 10;
-            additionalIncentive = (salary * additionalYears) / 52; // 52 weeks in a year
+            additionalIncentive = (pensionableSalary * additionalYears) / 52; // 52 weeks in a year
         }
     }
 
@@ -84,7 +93,10 @@ function calculateIncentive(age, salary, yearsOfService) {
         additionalIncentive,
         totalIncentive,
         firstPeriodYears,
-        additionalYears
+        additionalYears,
+        pensionableSalary,
+        totalSalary,
+        pensionablePercentage
     };
 }
 
@@ -95,6 +107,21 @@ function displayResults(result) {
 
     // Update programme type
     document.getElementById('programme-type').textContent = result.programmeType;
+
+    // Update salary breakdown
+    const salaryBreakdownDiv = document.getElementById('salary-breakdown');
+    if (result.pensionablePercentage === 100) {
+        // Hide salary breakdown for 100% (basic salary)
+        salaryBreakdownDiv.style.display = 'none';
+    } else {
+        // Show salary breakdown for SMS members
+        salaryBreakdownDiv.style.display = 'flex';
+        document.getElementById('salary-info').textContent =
+            `${formatCurrency(result.totalSalary)} × ${result.pensionablePercentage}%`;
+    }
+
+    // Update pensionable salary
+    document.getElementById('pensionable-salary').textContent = formatCurrency(result.pensionableSalary);
 
     // Update first period
     const firstPeriodText = `${formatCurrency(result.firstPeriodIncentive)} (${result.firstPeriodYears} years)`;
